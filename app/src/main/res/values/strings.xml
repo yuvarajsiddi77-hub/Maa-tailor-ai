@@ -1,0 +1,108 @@
+<resources>
+    <string name="app_name">Maa Tailor AI</string>
+    <string name="app_subtitle">Find the perfect design for your fabric</string>
+
+    <!-- Navigation -->
+    <string name="nav_studio">Studio</string>
+    <string name="nav_orders">Orders</string>
+    <string name="cd_back">Go back</string>
+
+    <!-- Home Screen -->
+    <string name="home_badge">Couture Blouse Studio</string>
+    <string name="home_take_photo">Take Photo</string>
+    <string name="home_choose_gallery">Choose from Gallery</string>
+    <string name="home_quick_steps_title">Simple 3-Step Process</string>
+    <string name="home_step_1_title">Add Fabric Photo</string>
+    <string name="home_step_1_desc">Snap a clear photo of your saree or blouse cloth in good light.</string>
+    <string name="home_step_2_title">Pick Preferences</string>
+    <string name="home_step_2_desc">Choose occasion, blouse style, sleeve length, and neckline.</string>
+    <string name="home_step_3_title">Get 4 AI Designs</string>
+    <string name="home_step_3_desc">View matching blouse concepts and save directly with customer details.</string>
+    <string name="home_saved_orders_cta">Saved Customer Orders (%1$d)</string>
+    <string name="home_hero_cd">Silk saree fabrics, golden zari border, brass scissors, and measuring tape</string>
+
+    <!-- Permissions -->
+    <string name="camera_permission_title">Camera Access Needed</string>
+    <string name="camera_permission_rationale">Maa Tailor AI uses your camera to take a clear photo of your saree or blouse fabric so it can suggest matching designs.</string>
+    <string name="camera_permission_allow">Allow Camera</string>
+    <string name="camera_permission_denied_title">Camera Permission Denied</string>
+    <string name="camera_permission_denied_message">You can still select a fabric photo from your gallery, or enable Camera access in App Settings anytime.</string>
+    <string name="action_open_settings">Open Settings</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_use_gallery">Choose from Gallery</string>
+
+    <!-- Fabric Preview Screen -->
+    <string name="preview_title">Check Fabric Photo</string>
+    <string name="preview_subtitle">Make sure the colors, pattern, and border are clearly visible.</string>
+    <string name="preview_tip">Tip: Natural daylight gives the best color matching for blouse designs.</string>
+    <string name="preview_rotate">Rotate</string>
+    <string name="preview_retake">Change Photo</string>
+    <string name="preview_continue">Continue</string>
+    <string name="preview_fabric_cd">Selected saree or blouse fabric preview</string>
+
+    <!-- Design Options Screen -->
+    <string name="options_title">Design Options</string>
+    <string name="options_subtitle">Choose what suits your customer best.</string>
+    <string name="options_fabric_label">Your Selected Fabric</string>
+    <string name="options_occasion_label">Occasion</string>
+    <string name="options_blouse_style_label">Blouse Style</string>
+    <string name="options_sleeve_style_label">Sleeve Style</string>
+    <string name="options_neck_style_label">Neck Style</string>
+    <string name="options_generate">Generate Designs</string>
+
+    <!-- Generated Designs Screen -->
+    <string name="designs_title">Blouse Design Ideas</string>
+    <string name="designs_subtitle">Tap any design card to select it for your customer.</string>
+    <string name="designs_analyzing_title">Studying Your Fabric…</string>
+    <string name="designs_analyzing_desc">Reading main colors, weave, motif patterns, and border details to craft 4 practical tailor-ready concepts.</string>
+    <string name="designs_fabric_analysis_title">Fabric Analysis</string>
+    <string name="designs_colors_label">Detected Colors</string>
+    <string name="designs_pattern_label">Pattern</string>
+    <string name="designs_texture_label">Texture</string>
+    <string name="designs_border_label">Border</string>
+    <string name="designs_rendering_image">Creating blouse preview…</string>
+    <string name="designs_retry_image">Retry Image</string>
+    <string name="designs_regenerate">Regenerate Ideas</string>
+    <string name="designs_selected_badge">Selected</string>
+    <string name="designs_tap_to_select">Select Design</string>
+    <string name="designs_tailor_notes_toggle">Tailor Stitching Notes</string>
+    <string name="designs_save_customer">Save for Customer</string>
+    <string name="designs_error_title">Could Not Generate Designs</string>
+    <string name="designs_retry_all">Try Again</string>
+    <string name="designs_option_number">Option %1$d of 4</string>
+
+    <!-- Save Customer Screen -->
+    <string name="save_title">Save Customer Design</string>
+    <string name="save_subtitle">Store measurements, delivery date, and price on this phone.</string>
+    <string name="save_selected_design">Selected Design</string>
+    <string name="save_customer_name">Customer Name</string>
+    <string name="save_phone_number">Phone Number</string>
+    <string name="save_measurements">Measurements &amp; Notes</string>
+    <string name="save_measurements_hint">e.g. Bust 36, Waist 30, Length 14.5, Sleeve 10, Hook in back</string>
+    <string name="save_delivery_date">Delivery Date</string>
+    <string name="save_pick_date">Pick Date</string>
+    <string name="save_stitching_price">Stitching Price (₹)</string>
+    <string name="save_button">Save Order Locally</string>
+    <string name="save_success_message">Order saved for %1$s</string>
+    <string name="save_error_name">Please enter the customer\'s name.</string>
+    <string name="save_error_phone">Please enter a phone number.</string>
+    <string name="save_quick_insert_label">Quick Measurement Labels</string>
+
+    <!-- Orders Screen -->
+    <string name="orders_title">Customer Orders</string>
+    <string name="orders_search_hint">Search by customer name or phone</string>
+    <string name="orders_empty_title">No Saved Orders Yet</string>
+    <string name="orders_empty_desc">Take a photo of a saree fabric to create matching blouse ideas and save your first customer order here.</string>
+    <string name="orders_start_new">Start New Design</string>
+    <string name="orders_status_pending">Stitching</string>
+    <string name="orders_status_ready">Ready</string>
+    <string name="orders_status_delivered">Delivered</string>
+    <string name="orders_call_customer">Call</string>
+    <string name="orders_delete">Delete Order</string>
+    <string name="orders_delete_confirm_title">Delete this order?</string>
+    <string name="orders_delete_confirm_msg">This will permanently remove the order for %1$s from this device.</string>
+    <string name="orders_detail_fabric">Fabric Photo</string>
+    <string name="orders_detail_design">Blouse Design</string>
+    <string name="orders_detail_close">Close</string>
+    <string name="orders_delivery_prefix">Delivery: %1$s</string>
+</resources>

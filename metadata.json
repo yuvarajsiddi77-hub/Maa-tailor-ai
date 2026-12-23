@@ -1,0 +1,6 @@
+{
+  "name": "Maa Tailor AI",
+  "description": "Find the perfect blouse design for your saree fabric with AI-powered visual concepts and local customer order tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
